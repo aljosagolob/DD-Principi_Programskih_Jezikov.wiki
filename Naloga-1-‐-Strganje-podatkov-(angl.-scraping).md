@@ -1,0 +1,1 @@
+### Opis rešitve za scrapanje

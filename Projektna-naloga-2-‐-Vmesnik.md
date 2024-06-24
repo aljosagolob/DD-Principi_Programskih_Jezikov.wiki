@@ -1,0 +1,1 @@
+### Rešitev za vmesnik
